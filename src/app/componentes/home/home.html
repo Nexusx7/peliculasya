@@ -1,0 +1,72 @@
+<div class="container">
+  <h1 class="text-center mt-5">🎬 Bienvenido a Reseñas de Películas 🤞</h1>
+  <p class="text-center">Aquí encontrarás reseñas y opiniones sobre películas recientes.</p>
+</div>
+
+<!-- TARJETAS DE PELÍCULAS -->
+<div class="container mt-4">
+  <div class="row">
+
+    <!-- Tarjeta Duro de Matar -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="assets/img/durodematar.jpg" class="card-img-top" alt="Duro de Matar">
+        <div class="card-body">
+          <h5 class="card-title">Duro de Matar</h5>
+          <p class="card-text">Duro de matar es una icónica película de acción...</p>
+          <a routerLink="/pelicula" class="btn btn-primary">Ver detalles</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta Matrix -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="assets/img/matrix.jpg" class="card-img-top" alt="Matrix">
+        <div class="card-body">
+          <h5 class="card-title">Matrix</h5>
+          <p class="card-text">The Matrix es una aventura de ciencia ficción emocionante...</p>
+          <a routerLink="/pelicula" class="btn btn-primary">Ver detalles</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta Laberinto del Fauno -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="assets/img/fauno.jpg" class="card-img-top" alt="Laberinto del Fauno">
+        <div class="card-body">
+          <h5 class="card-title">Laberinto del Fauno</h5>
+          <p class="card-text">
+            En la España de 1944, la joven Ofelia y su madre enferma llegan al lugar en el que se
+            encuentra el nuevo esposo de su madre, un sádico oficial del Ejército que intenta aplastar
+            el levantamiento de una guerrilla...
+          </p>
+          <a routerLink="/pelicula" class="btn btn-primary">Ver detalles</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- SECCIÓN DE COMENTARIOS -->
+<section class="mt-4">
+  <h5 class="mb-3">💬 Comentarios</h5>
+
+  <form class="mb-3">
+    <div class="mb-3">
+      <label class="form-label">Tu nombre</label>
+      <input type="text" class="form-control" placeholder="Escribe tu nombre">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Tu comentario</label>
+      <textarea class="form-control" rows="3" placeholder="Escribe tu comentario aquí..."></textarea>
+    </div>
+
+    <button type="button" class="btn btn-primary">Publicar comentario</button>
+  </form>
+
+  <div id="comentarios"></div>
+</section>
